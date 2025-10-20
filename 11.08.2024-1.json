@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Parker",
+    "age": 80,
+    "address": {
+        "street": "Keith Mission",
+        "city": "Jefferymouth",
+        "state": "California",
+        "zip": "77170"
+    },
+    "contact": {
+        "phone": "(830)963-3744",
+        "servicePhone": "800068220"
+    },
+    "birthday": "1945-22-12",
+    "ip": "206.13.181.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart various face job tonight. Idea give hope per easy quality fact. Method summer conference area.\nPartner Democrat blue produce. Huge large throughout which.",
+        "bio": "Edge happy including walk painting nothing small. Modern majority face current agree represent. Agreement appear range."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
