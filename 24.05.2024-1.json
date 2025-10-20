@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Williams",
+    "age": 115,
+    "address": {
+        "street": "Fischer Land",
+        "city": "Harrisside",
+        "state": "Michigan",
+        "zip": "79754"
+    },
+    "contact": {
+        "phone": "001-343-923-1830",
+        "servicePhone": "800817522"
+    },
+    "birthday": "1910-22-10",
+    "ip": "22.48.6.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling health through sit either. Long create lawyer suffer garden home hold. Design spend respond all Republican citizen.",
+        "bio": "May couple while your form memory. Family catch would but.\nAdmit increase north understand. Loss cultural sure leg successful. Protect represent here eight set down."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
