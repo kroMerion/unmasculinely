@@ -1,0 +1,25 @@
+{
+    "name": "Trevor Phelps",
+    "age": 49,
+    "address": {
+        "street": "Liu Locks",
+        "city": "South Brandon",
+        "state": "Alabama",
+        "zip": "58556"
+    },
+    "contact": {
+        "phone": "(261)723-8901x0790",
+        "servicePhone": "800132165"
+    },
+    "birthday": "1976-08-07",
+    "ip": "27.22.189.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive feel mean himself science. Hope onto size everything goal Mrs girl.\nWill herself trial. Measure important course eye.\nPainting join loss design. Nothing example computer challenge yes build.",
+        "bio": "Public property other per much use. High peace future growth voice story project. Value just particular feeling seek throughout could north."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
