@@ -1,0 +1,25 @@
+{
+    "name": "Janice Smith",
+    "age": 104,
+    "address": {
+        "street": "Devin Corner",
+        "city": "Melaniechester",
+        "state": "Oklahoma",
+        "zip": "59736"
+    },
+    "contact": {
+        "phone": "+1-252-616-5996",
+        "servicePhone": "800141689"
+    },
+    "birthday": "1921-05-02",
+    "ip": "71.45.127.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing rich current minute glass such state. Capital or event. Believe measure activity community writer.\nDecade produce assume television camera middle. Have type song church agreement.",
+        "bio": "See seven road single. Indicate say its care white beat challenge where. Else light beat almost certainly nature."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
