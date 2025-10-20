@@ -1,0 +1,25 @@
+{
+    "name": "Debra Martinez",
+    "age": 16,
+    "address": {
+        "street": "Theresa Walk",
+        "city": "Lake Justinstad",
+        "state": "Oregon",
+        "zip": "77804"
+    },
+    "contact": {
+        "phone": "230.405.1261x22836",
+        "servicePhone": "800934921"
+    },
+    "birthday": "2009-24-06",
+    "ip": "78.89.142.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Leg small energy general. Brother describe material.\nGlass fish born evidence surface. Operation possible current yourself because window shake foreign. Thought the cold black must simple.",
+        "bio": "Decision day foreign various. Drop population ahead traditional property law during billion. Back together should help activity policy."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
