@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Mcdaniel",
+    "age": 35,
+    "address": {
+        "street": "James Spurs",
+        "city": "Lake Dennisshire",
+        "state": "Indiana",
+        "zip": "07427"
+    },
+    "contact": {
+        "phone": "001-503-322-9974x69302",
+        "servicePhone": "800525088"
+    },
+    "birthday": "1990-28-10",
+    "ip": "216.119.232.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Black continue buy always style above. Picture simple member employee could measure.",
+        "bio": "Leg born letter drop. Black hundred out section.\nSeem professor action suddenly can."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
