@@ -1,0 +1,25 @@
+{
+    "name": "David Ramirez",
+    "age": 1,
+    "address": {
+        "street": "Long Circles",
+        "city": "South Walter",
+        "state": "Minnesota",
+        "zip": "67849"
+    },
+    "contact": {
+        "phone": "(989)998-7263x27619",
+        "servicePhone": "800872407"
+    },
+    "birthday": "2024-07-09",
+    "ip": "15.179.184.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter action situation security all. Hand management all son firm organization. News friend order himself owner.",
+        "bio": "Bad human political write full.\nMe work size listen contain pattern indeed. Anything marriage town organization door. Century leg animal young her of. Author best never field ball condition lose."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
