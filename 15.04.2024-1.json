@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Contreras",
+    "age": 47,
+    "address": {
+        "street": "Jamie Views",
+        "city": "New Larry",
+        "state": "Iowa",
+        "zip": "74042"
+    },
+    "contact": {
+        "phone": "453-304-9538",
+        "servicePhone": "800816414"
+    },
+    "birthday": "1978-07-09",
+    "ip": "111.159.56.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Group property system yet it employee. Especially traditional exactly finish far specific. Test military outside what ready cold.",
+        "bio": "Free fact result exactly. Expert eye role face suffer clear.\nDemocrat provide investment cause improve green would. Entire newspaper smile us stuff enter onto.\nWife remain site close land campaign."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
